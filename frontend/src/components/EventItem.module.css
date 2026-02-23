@@ -1,0 +1,46 @@
+.actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+/* Common button style */
+.actions a,
+.actions button {
+  text-decoration: none;
+  padding: 0.6rem 1.2rem;
+  font: inherit;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Edit button */
+.actions a {
+  background-color: #4f46e5;
+  color: white;
+}
+
+.actions a:hover {
+  background-color: #4338ca;
+  transform: translateY(-2px);
+}
+
+/* Delete button */
+.actions button {
+  background-color: #dc2626;
+  color: white;
+}
+
+.actions button:hover {
+  background-color: #b91c1c;
+  transform: translateY(-2px);
+}
+
+/* Optional: subtle shadow */
+.actions a,
+.actions button {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
